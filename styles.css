@@ -1,0 +1,109 @@
+body{
+    background-color: rgb(28, 28, 28);
+    color: white; margin: auto;
+text-align: middle;
+}
+
+a:visited
+{color: yellow;}
+
+a:link
+{color: yellow;}
+
+@font-face {
+    font-family: "test";
+    src: url(fonts/LoudBeats.ttf);
+}
+
+h1 { font-family: "test", Arial, sans-serif; }
+
+h1 {
+   position: relative;
+    left: 300px; 
+    top: 30px;
+}
+
+
+.pic1{
+    position: absolute;
+    left: 300px;
+}
+
+.pic2{
+    position: absolute;
+    left: 620px;
+}
+
+.pic3{
+    position: absolute;
+    left: 940px;
+}
+
+.pic4{
+    position: absolute;
+    top: 500px;
+    left: 300px;
+}
+
+.pic5{
+    position: absolute;
+    top: 500px;
+    left: 620px;
+}
+
+.pic6{
+    position: absolute;
+    top: 500px;
+    left: 940px;
+}
+
+.pic7{
+   position: absolute;
+    top: 750px;
+    left: 300px;
+}
+
+.pic8{
+    position: absolute;
+    top: 750px;
+    left: 620px;
+}
+
+.pic9{
+    position: absolute;
+    top: 750px;
+    left: 940px;
+}
+
+.pic10{
+    position: absolute;
+    top: 1000px;
+    left: 300px;
+}
+
+.pic11{
+    position: absolute;
+    top: 1000px;
+    left: 620px;
+}
+
+
+
+.top {
+    position: fixed;
+    left: 0%;
+    
+}
+
+.bar {
+    position: fixed;
+    left: 0%;
+    
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    gap: 1px;
+    justify-content: center;
+}
